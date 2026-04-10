@@ -1,0 +1,62 @@
+signaltrust/
+├── README.md
+├── .gitignore
+├── .env.example
+├── requirements.txt
+├── run.py
+├── config.py
+│
+├── app/
+│   ├── __init__.py
+│   ├── models.py
+│   ├── extensions.py
+│   ├── routes/
+│   │   ├── __init__.py
+│   │   ├── api.py
+│   │   ├── dashboard.py
+│   │   └── auth.py
+│   │
+│   ├── services/
+│   │   ├── ingestion_service.py
+│   │   ├── quality_service.py
+│   │   ├── alert_service.py
+│   │   └── confidence_service.py
+│   │
+│   ├── templates/
+│   │   ├── base.html
+│   │   ├── login.html
+│   │   ├── dashboard.html
+│   │   └── resident_detail.html
+│   │
+│   ├── static/
+│   │   ├── css/
+│   │   │   └── styles.css
+│   │   └── js/
+│   │       └── dashboard.js
+│   │
+│   └── utils/
+│       ├── validators.py
+│       ├── logging_config.py
+│       └── helpers.py
+│
+├── data/
+│   ├── seed_residents.json
+│   └── sample_readings.json
+│
+├── scripts/
+│   ├── seed_db.py
+│   ├── simulate_device.py
+│   └── generate_bad_data.py
+│
+├── tests/
+│   ├── conftest.py
+│   ├── test_auth.py
+│   ├── test_api_readings.py
+│   ├── test_quality_service.py
+│   ├── test_alert_service.py
+│   └── test_dashboard_routes.py
+│
+└── docs/
+    ├── architecture.md
+    ├── api_spec.md
+    └── demo_script.md
